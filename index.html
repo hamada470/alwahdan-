@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أفضل مقاول ترميم بالرياض | ترميم منازل وفلل وتركيب رخام وسيراميك وتفصيل مغاسل</title>
+    <meta name="description" content="مقاول ترميم بالرياض متخصص في ترميم المنازل والفلل القديمة، ترميم حمامات ومطابخ، تركيب سيراميك وبورسلان ورخام، وتفصيل مغاسل رخام فخمة بأعلى جودة وأقل تكلفة في جميع أحياء الرياض.">
+    <meta name="keywords" content="مقاول ترميم بالرياض, شركة ترميم منازل بالرياض, ترميم فلل بالرياض, مقاول تشطيبات بالرياض, معلم تركيب سيراميك بالرياض, مبلط بالرياض, تركيب رخام بالرياض, تفصيل مغاسل رخام بالرياض, ترميم حمامات بالرياض, صيانة مباني بالرياض">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #1a252f;
+            --accent: #d4af37;
+            --accent-hover: #b59226;
+            --call-btn: #0d6efd;
+            --call-hover: #0b5ed7;
+            --whatsapp: #25d366;
+            --light-bg: #f8f9fa;
+            --text-dark: #2c3e50;
+            --text-muted: #5a6a7e;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: var(--text-dark);
+            line-height: 1.8;
+            padding-bottom: 80px;
+        }
+
+        /* الهيدر العلوي */
+        header {
+            background-color: var(--primary);
+            color: #fff;
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 900;
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .header-call-btn {
+            background-color: var(--accent);
+            color: var(--primary);
+            padding: 10px 22px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.3);
+        }
+
+        .header-call-btn:hover {
+            background-color: var(--accent-hover);
+            transform: scale(1.05);
+        }
+
+        /* القسم الرئيسي (Hero) */
+        .hero {
+            background: linear-gradient(rgba(26, 37, 47, 0.88), rgba(26, 37, 47, 0.92)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1500&q=80') center/cover;
+            color: #fff;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.3rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            color: #e0e6ed;
+        }
+
+        /* زر الاتصال الموحد داخل الأقسام */
+        .section-call-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--call-btn);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.05rem;
+            margin-top: 20px;
+            transition: 0.3s;
+            box-shadow: 0 4px 12px rgba(13, 110, 253, 0.25);
+        }
+
+        .section-call-btn:hover {
+            background-color: var(--call-hover);
+            transform: translateY(-2px);
+        }
+
+        /* تنسيق الأقسام */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        .service-section {
+            background: var(--light-bg);
+            border-radius: 14px;
+            padding: 35px;
+            margin-bottom: 35px;
+            border-right: 5px solid var(--accent);
+            box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+        }
+
+        .service-section h2 {
+            color: var(--primary);
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .service-section p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            margin-bottom: 15px;
+        }
+
+        .keywords-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .keyword-tag {
+            background: #e9ecef;
+            color: var(--primary);
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* قسم الأسئلة الشائعة */
+        .faq-section {
+            background: #fff;
+            border: 1px solid #e0e6ed;
+            border-radius: 14px;
+            padding: 35px;
+            margin-bottom: 35px;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .faq-item h3 {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+        }
+
+        /* الأزرار العائمة (يمين ويسار) */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 25px;
+            right: 20px;
+            background-color: var(--whatsapp);
+            color: #fff;
+            padding: 14px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 5px 18px rgba(37, 211, 102, 0.45);
+            z-index: 9999;
+            transition: 0.3s;
+        }
+
+        .floating-whatsapp:hover {
+            transform: scale(1.07);
+        }
+
+        .floating-call {
+            position: fixed;
+            bottom: 25px;
+            left: 20px;
+            background-color: var(--call-btn);
+            color: #fff;
+            padding: 14px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 5px 18px rgba(13, 110, 253, 0.45);
+            z-index: 9999;
+            transition: 0.3s;
+        }
+
+        .floating-call:hover {
+            transform: scale(1.07);
+        }
+
+        /* الفوتر */
+        footer {
+            background-color: var(--primary);
+            color: #fff;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.7rem; }
+            .logo { font-size: 1.1rem; }
+            .header-call-btn { padding: 8px 15px; font-size: 0.9rem; }
+            .floating-whatsapp, .floating-call {
+                padding: 12px 16px;
+                font-size: 0.9rem;
+                bottom: 15px;
+            }
+            .floating-whatsapp { right: 12px; }
+            .floating-call { left: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الهيدر مع زر الاتصال -->
+    <header>
+        <a href="#" class="logo">مقاول ترميم وتشطيبات الرياض</a>
+        <a href="tel:0581587536" class="header-call-btn">📞 اتصل الآن: 0581587536</a>
+    </header>
+
+    <!-- القسم الترحيبي (Hero) -->
+    <section class="hero">
+        <h1>أفضل مقاول ترميم منازل وفلل بالرياض – تشطيبات فاخرة وتركيب رخام وسيراميك</h1>
+        <p>نقدم حلولاً هندسية متكاملة في <strong>ترميم المباني القديمة بالرياض</strong>، تجديد الفلل والشقق، تركيب البورسلان والسيراميك، وتفصيل أرقى مغاسل الرخام الطبيعي والصناعي بضمان شامل وأسعار تنافسية في شمال وشرق وغرب وجنوب الرياض.</p>
+        <a href="tel:0581587536" class="section-call-btn" style="background-color: var(--accent); color: var(--primary);">📞 اطلب معاينة مجانية الآن: 0581587536</a>
+    </section>
+
+    <div class="container">
+
+        <!-- القسم 1: ترميم المنازل والفلل -->
+        <section class="service-section">
+            <h2>1. مقاول ترميم منازل وفلل بالرياض (ترميم شامل وجزئي)</h2>
+            <p>إذا كنت تبحث عن <strong>أفضل شركة ترميم بالرياض</strong> لإعادة إحياء منزلك أو فيلتك، فنحن نتولى كافة أعمال الترميم الإنشائي والمعماري، معالجة تشققات الجدران والأسقف، عزل الأسطح والخزانات، وتحديث الواجهات الخارجية بأحدث التصاميم العصرية.</p>
+            <div class="keywords-list">
+                <span class="keyword-tag">مقاول ترميم بالرياض</span>
+                <span class="keyword-tag">ترميم فلل قديمة بالرياض</span>
+                <span class="keyword-tag">ترميم منازل بالتقسيط والكاش</span>
+                <span class="keyword-tag">صيانة مباني بالرياض</span>
+            </div>
+            <a href="tel:0581587536" class="section-call-btn">📞 اتصل بمقاول الترميم الآن: 0581587536</a>
+        </section>
+
+        <!-- القسم 2: تركيب سيراميك وبورسلان -->
+        <section class="service-section">
+            <h2>2. معلم تركيب سيراميك وبورسلان بالرياض (مبلط محترف)</h2>
+            <p>نمتلك أمهر <strong>مبلط بالرياض</strong> متخصص في تركيب جميع مقاسات البورسلان (أرضيات وجدران) والسيراميك باستخدام أحدث تقنيات التسوية بالليزر والفواصل الدقيقة (صلايب) مع الغراء الأصلي لضمان عدم التطبيل أو الهبوط مستقبلاً.</p>
+            <div class="keywords-list">
+                <span class="keyword-tag">معلم سيراميك بالرياض</span>
+                <span class="keyword-tag">مبلط بورسلان بالرياض</span>
+                <span class="keyword-tag">تغيير بلاط الحوش والسطح</span>
+                <span class="keyword-tag">تركيب بلاط فوق بلاط</span>
+            </div>
+            <a href="tel:0581587536" class="section-call-btn">📞 تواصل مع معلم السيراميك: 0581587536</a>
+        </section>
+
+        <!-- القسم 3: تركيب رخام وتفصيل مغاسل -->
+        <section class="service-section">
+            <h2>3. تركيب رخام وتفصيل مغاسل رخام بالرياض حسب الطلب</h2>
+            <p>ننفذ أرقى أعمال <strong>تركيب الرخام للأرضيات والدرج والواجهات بالرياض</strong>، بالإضافة إلى ورشة متخصصة في <strong>تفصيل مغاسل رخام فخمة</strong> للمجالس والضيوف بتصاميم مودرن وكلاسيك مع إضاءات مخفية وأحواض مخفية مقاومة للرطوبة والماء.</p>
+            <div class="keywords-list">
+                <span class="keyword-tag">تفصيل مغاسل رخام بالرياض</span>
+                <span class="keyword-tag">تركيب رخام درج وأرضيات</span>
+                <span class="keyword-tag">مغاسل رخام صناعي وطبيعي</span>
+                <span class="keyword-tag">معلم رخام بالرياض</span>
+            </div>
+            <a href="tel:0581587536" class="section-call-btn">📞 اطلب كتالوج وأسعار المغاسل والرخام: 0581587536</a>
+        </section>
+
+        <!-- القسم 4: ترميم الحمامات والمطابخ -->
+        <section class="service-section">
+            <h2>4. ترميم وتجديد حمامات ومطابخ بالرياض</h2>
+            <p>خدمة متكاملة لتجديد دورات المياه والمطابخ تشمل تكسير البلاط القديم، تأسيس سباكة حرارية وكهرباء جديدة بالكامل، تنفيذ العزل المائي المعتمد، وتركيب أطقم صحية معلقة وشاور مخفي بأعلى معايير الجودة.</p>
+            <div class="keywords-list">
+                <span class="keyword-tag">ترميم حمامات بالرياض</span>
+                <span class="keyword-tag">تجديد مطابخ بالرياض</span>
+                <span class="keyword-tag">عزل حمامات ومطابخ</span>
+                <span class="keyword-tag">سباك وكهربائي تأسيس</span>
+            </div>
+            <a href="tel:0581587536" class="section-call-btn">📞 احجز موعد لمعاينة الحمام أو المطبخ: 0581587536</a>
+        </section>
+
+        <!-- القسم 5: التشطيبات الداخلية والدهانات والديكورات -->
+        <section class="service-section">
+            <h2>5. مقاول تشطيبات داخلية ودهانات وجبس بورد بالرياض</h2>
+            <p>نستلم وحدتك السكنية أو التجارية على العظم ونسلمك إياها على المفتاح. ننفذ كافة أعمال اللياسة، الدهانات الداخلية والخارجية (جوتن والجزيرة)، ديكورات الجبس بورد، بديل الرخام، وبديل الخشب بأيدي فنيين محترفين.</p>
+            <div class="keywords-list">
+                <span class="keyword-tag">مقاول تشطيب بالرياض</span>
+                <span class="keyword-tag">تشطيب شقق وفلل تسليم مفتاح</span>
+                <span class="keyword-tag">معلم دهانات وجبس بالرياض</span>
+                <span class="keyword-tag">تركيب بديل الرخام بالرياض</span>
+            </div>
+            <a href="tel:0581587536" class="section-call-btn">📞 استفسر عن أسعار التشطيب بالمتر: 0581587536</a>
+        </section>
+
+        <!-- القسم 6: الأسئلة الشائعة -->
+        <section class="faq-section">
+            <h2>أسئلة شائعة حول خدمات الترميم والتشطيب في الرياض</h2>
+            
+            <div class="faq-item">
+                <h3>كم تكلفة متر الترميم أو تركيب السيراميك والرخام في الرياض؟</h3>
+                <p>تختلف التكلفة بناءً على مساحة الموقع ونوع المواد المختارة (بالمواد أو شغل يد فقط). نوفر زيارة ميدانية مجانية في جميع أحياء الرياض لتقديم تسعيرة دقيقة ومفصلة قبل البدء.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>هل تشمل خدماتكم جميع أحياء الرياض؟</h3>
+                <p>نعم، نغطي كافة أحياء الرياض بما في ذلك: حي النرجس، الياسمين، الملقا، العقيق، حطين، قرطبة، الرمال، ظهرة لبن، السويدي، والشفا، مع سرعة في الإنجاز والتزام تام بالمواعيد.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>كم يستغرق تفصيل وتركيب مغاسل الرخام؟</h3>
+                <p>يتم أخذ المقاسات في نفس اليوم، ويستغرق التصنيع والتركيب من 3 إلى 5 أيام عمل فقط حسب التصميم المطلوب ونوع الرخام.</p>
+            </div>
+
+            <a href="tel:0581587536" class="section-call-btn">📞 لديك استفسار آخر؟ اتصل بنا مباشرة: 0581587536</a>
+        </section>
+
+    </div>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026 - مؤسسة مقاولات الترميم والتشطيبات والرخام بالرياض</p>
+        <p style="margin-top: 8px; color: var(--accent);">نخدمكم على مدار الساعة في جميع أحياء الرياض</p>
+        <a href="tel:0581587536" class="section-call-btn" style="background-color: var(--accent); color: var(--primary);">📞 اتصال مباشر: 0581587536</a>
+    </footer>
+
+    <!-- زر واتساب عائم على اليمين -->
+    <a href="https://wa.me/966581587536?text=السلام%20عليكم،%20أرغب%20في%20الاستفسار%20عن%20خدمات%20الترميم%20والرخام%20بالرياض" target="_blank" class="floating-whatsapp">
+        💬 واتساب
+    </a>
+
+    <!-- زر اتصال عائم على اليسار -->
+    <a href="tel:0581587536" class="floating-call">
+        📞 اتصال مباشر
+    </a>
+
+</body>
+</html>
